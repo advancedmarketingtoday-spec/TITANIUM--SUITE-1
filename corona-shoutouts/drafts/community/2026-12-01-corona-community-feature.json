@@ -1,0 +1,160 @@
+{
+  "status": "draft",
+  "publication": "Corona Shoutouts",
+  "title": "Peppermint Ridge Gives Corona Adults a Lifelong Place to Belong",
+  "date": "2026-12-01",
+  "timezone": "America/Los_Angeles",
+  "generated_at": "2026-12-01T07:00:00-08:00",
+  "theme": "Corona Local Business & Community Spotlight",
+  "spotlight_type": "nonprofit",
+  "seo_summary": "Meet Peppermint Ridge, a Corona nonprofit providing lifelong homes and support for adults with developmental disabilities.",
+  "readiness": "READY FOR HUMAN REVIEW — DRAFT ONLY",
+  "publication_ready": false,
+  "duplicate_check": {
+    "query": "Peppermint Ridge",
+    "scope": "corona-shoutouts/drafts/community",
+    "result": "No existing community-feature draft found"
+  },
+  "sources": [
+    {
+      "name": "Peppermint Ridge official website",
+      "url": "https://www.peppermintridge.org/",
+      "publisher": "Peppermint Ridge",
+      "retrieved_at": "2026-12-01",
+      "supports": "History, mission, main-campus address, activities, Build-A-Bench initiative and 2026 year-end campaign"
+    },
+    {
+      "name": "Peppermint Ridge — Our Homes",
+      "url": "https://www.peppermintridge.org/our-homes",
+      "publisher": "Peppermint Ridge",
+      "retrieved_at": "2026-12-01",
+      "supports": "Twelve licensed homes, five levels of care, supported living services, campus and community-home counts"
+    },
+    {
+      "name": "Peppermint Ridge — Get Involved",
+      "url": "https://www.peppermintridge.org/get-involved",
+      "publisher": "Peppermint Ridge",
+      "retrieved_at": "2026-12-01",
+      "supports": "Individual volunteer process, group volunteering, outreach contact, giving and bench options"
+    },
+    {
+      "name": "City of Corona nonprofit directory",
+      "url": "https://www.coronaca.gov/community/getting-involved/non-profits",
+      "publisher": "City of Corona",
+      "retrieved_at": "2026-12-01",
+      "supports": "Independent confirmation that Corona maintains a local nonprofit directory; Peppermint Ridge details rely on the organization’s current primary pages"
+    },
+    {
+      "name": "Hills near Corona California seen from Air",
+      "url": "https://commons.wikimedia.org/wiki/File:Hills_near_Corona_California_seen_from_Air.jpg",
+      "publisher": "Wikimedia Commons",
+      "retrieved_at": "2026-12-01",
+      "supports": "Image creator, local description and CC0 license"
+    },
+    {
+      "name": "Cleanup Volunteers",
+      "url": "https://commons.wikimedia.org/wiki/File:Volunteers_cleaning_up_the_grounds_of_the_park._(9878f75d-1dd8-b71b-0b02-711f0d856e60).JPG",
+      "publisher": "Wikimedia Commons / U.S. National Park Service",
+      "retrieved_at": "2026-12-01",
+      "supports": "Image description, National Park Service authorship and U.S. public-domain status"
+    },
+    {
+      "name": "Corona Shoutouts Prep Sports Roundup",
+      "url": "https://coronashoutouts.com/articles/prep-sports-roundup",
+      "publisher": "Corona Shoutouts",
+      "retrieved_at": "2026-12-01",
+      "supports": "Published internal sports index destination"
+    }
+  ],
+  "featured_image": {
+    "status": "rights-cleared",
+    "role": "featured",
+    "direct_url": "https://upload.wikimedia.org/wikipedia/commons/d/db/Hills_near_Corona_California_seen_from_Air.jpg",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Hills_near_Corona_California_seen_from_Air.jpg",
+    "creator": "Northwalker",
+    "license": "CC0 1.0 Universal Public Domain Dedication",
+    "credit": "Photo by Northwalker, CC0, via Wikimedia Commons",
+    "restrictions": "Local landscape image; do not identify it as a Peppermint Ridge property or event photograph",
+    "alt": "Aerial view of the hills near Corona California",
+    "caption": "The hills near Corona, photographed from the air; not a Peppermint Ridge property photo.",
+    "direct_image_url_accessible": true
+  },
+  "side_image": {
+    "status": "rights-cleared",
+    "role": "side",
+    "direct_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Volunteers_cleaning_up_the_grounds_of_the_park._%289878f75d-1dd8-b71b-0b02-711f0d856e60%29.JPG/1280px-Volunteers_cleaning_up_the_grounds_of_the_park._%289878f75d-1dd8-b71b-0b02-711f0d856e60%29.JPG",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Volunteers_cleaning_up_the_grounds_of_the_park._(9878f75d-1dd8-b71b-0b02-711f0d856e60).JPG",
+    "creator": "U.S. National Park Service",
+    "license": "Public domain in the United States as a U.S. federal government work",
+    "credit": "National Park Service photo, public domain, via Wikimedia Commons",
+    "restrictions": "Illustrative volunteer image; do not identify it as a Peppermint Ridge activity or depict the people as Peppermint Ridge participants",
+    "alt": "Volunteers working together during an outdoor community cleanup",
+    "caption": "Illustrative volunteer cleanup photo; not a Peppermint Ridge event photo.",
+    "direct_image_url_accessible": true
+  },
+  "inline_images": [
+    {
+      "position": 1,
+      "status": "rights-cleared",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Hills_near_Corona_California_seen_from_Air.jpg",
+      "creator": "Northwalker",
+      "license": "CC0 1.0 Universal Public Domain Dedication",
+      "rights_evidence": "The Wikimedia Commons file page records the creator’s worldwide CC0 public-domain dedication.",
+      "direct_url_accessible": true,
+      "is_placeholder": false
+    },
+    {
+      "position": 2,
+      "status": "rights-cleared",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Volunteers_cleaning_up_the_grounds_of_the_park._(9878f75d-1dd8-b71b-0b02-711f0d856e60).JPG",
+      "creator": "U.S. National Park Service",
+      "license": "Public domain in the United States as a U.S. federal government work",
+      "rights_evidence": "The Wikimedia Commons file page identifies the image as an official-duty National Park Service work in the U.S. public domain.",
+      "direct_url_accessible": true,
+      "is_placeholder": false
+    }
+  ],
+  "counts": {
+    "word_count": 599,
+    "opening_word_count": 51,
+    "meta_description_characters": 122,
+    "inline_figure_count": 2,
+    "inline_image_count": 2,
+    "image_placeholder_count": 0
+  },
+  "link_verification": [
+    {
+      "label": "Peppermint Ridge official website",
+      "url": "https://www.peppermintridge.org/",
+      "status": "verified available on 2026-12-01"
+    },
+    {
+      "label": "Peppermint Ridge Get Involved",
+      "url": "https://www.peppermintridge.org/get-involved",
+      "status": "verified available on 2026-12-01"
+    },
+    {
+      "label": "Corona Weather Hub",
+      "url": "/a/corona-weather",
+      "status": "publisher-provided route; manual production preview required"
+    },
+    {
+      "label": "Corona prep sports roundup",
+      "url": "/articles/prep-sports-roundup",
+      "status": "published destination verified on 2026-12-01"
+    }
+  ],
+  "remaining_gaps": [
+    "Preview the publisher-provided Corona Weather Hub route in the production environment.",
+    "The two licensed images are local-landscape and illustrative-volunteer photographs, not Peppermint Ridge property or event photographs.",
+    "Reconfirm the year-end campaign goal, deadline and bench sponsorship amounts before publication.",
+    "Obtain human editorial approval before any Letterman insertion or publication."
+  ],
+  "handoff": {
+    "destination": "GitHub repository handoff for Hermes/OpenClaw/Letterman consumption",
+    "direct_letterman_delivery_configured": false,
+    "api_status": "draft",
+    "auto_publish": false,
+    "human_approval_required": true
+  }
+}
