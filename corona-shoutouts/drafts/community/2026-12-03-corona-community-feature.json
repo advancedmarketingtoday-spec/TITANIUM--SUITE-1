@@ -1,0 +1,191 @@
+{
+  "status": "draft",
+  "publication": "Corona Shoutouts",
+  "title": "Corona Weekend Planner: Holiday Lights, Little Scientists and a Civic Center Celebration",
+  "date": "2026-12-03",
+  "timezone": "America/Los_Angeles",
+  "generated_at": "2026-12-03T07:00:44-08:00",
+  "theme": "Dos Lagos & Corona Weekend Planner",
+  "coverage_window": {
+    "start": "2026-12-04",
+    "end": "2026-12-06",
+    "timezone": "America/Los_Angeles"
+  },
+  "seo_summary": "Plan Corona's December 4-6 weekend with Dos Lagos lights, library activities and the Civic Center holiday celebration.",
+  "readiness": "READY FOR HUMAN REVIEW — DRAFT ONLY",
+  "publication_ready": false,
+  "duplicate_check": {
+    "query": "Holiday Lighting Celebration",
+    "scope": "corona-shoutouts/drafts/community",
+    "result": "No existing community-feature draft found"
+  },
+  "sources": [
+    {
+      "name": "The Shops at Dos Lagos — Christmas Comes Alive",
+      "url": "https://shopdoslagos.com/event/christmas-comes-alive-dos-lagos-christmas-light-show/",
+      "publisher": "The Shops at Dos Lagos",
+      "retrieved_at": "2026-12-03",
+      "supports": "Operating dates, address, outdoor format and attraction descriptions"
+    },
+    {
+      "name": "Dos Lagos Christmas Light Show official ticket page",
+      "url": "https://tickets.doslagoschristmas.com/",
+      "publisher": "Dos Lagos Christmas Light Show",
+      "retrieved_at": "2026-12-03",
+      "supports": "Current weekend hours, ticket prices, child policy and weather notice"
+    },
+    {
+      "name": "Corona Public Library — STEM For Little Twigs",
+      "url": "https://coronacalibrary.libcal.com/event/18043244",
+      "publisher": "Corona Public Library",
+      "retrieved_at": "2026-12-03",
+      "supports": "Friday date, time, room, ages, caregiver requirement and activity description"
+    },
+    {
+      "name": "Corona Public Library — Open Create",
+      "url": "https://coronacalibrary.libcal.com/event/17745713",
+      "publisher": "Corona Public Library",
+      "retrieved_at": "2026-12-03",
+      "supports": "Saturday date, time, makerspace location, ages and listed equipment"
+    },
+    {
+      "name": "City of Corona — 2026 Holiday Lighting Celebration",
+      "url": "https://www.coronaca.gov/news/2026-holiday-lighting-celebration",
+      "publisher": "City of Corona",
+      "retrieved_at": "2026-12-03",
+      "supports": "Activities, Polar Package, toy collection, parking and road closure"
+    },
+    {
+      "name": "City of Corona community event listing — Holiday Lighting Event",
+      "url": "https://community.coronaca.gov/coronaca_main/260219551",
+      "publisher": "City of Corona",
+      "retrieved_at": "2026-12-03",
+      "supports": "December 6 date, 4 p.m. start, Historic Civic Center address, free-event label and intended audiences"
+    },
+    {
+      "name": "City of Corona calendar",
+      "url": "https://www.coronaca.gov/departments/library/calendar",
+      "publisher": "City of Corona",
+      "retrieved_at": "2026-12-03",
+      "supports": "No separately listed City park program for the coverage window at retrieval"
+    },
+    {
+      "name": "Historic Civic Center photograph",
+      "url": "https://commons.wikimedia.org/wiki/File:CORONA_HIGH_SCHOOL,_RIVERSIDE_COUNTY,_CA.jpg",
+      "publisher": "Wikimedia Commons",
+      "retrieved_at": "2026-12-03",
+      "supports": "Building identification, creator and CC BY-SA 4.0 license"
+    },
+    {
+      "name": "Festive Decor photograph",
+      "url": "https://commons.wikimedia.org/wiki/File:Festive_Decor.jpg",
+      "publisher": "Wikimedia Commons",
+      "retrieved_at": "2026-12-03",
+      "supports": "Image description, creator and CC0 license"
+    },
+    {
+      "name": "Corona Shoutouts Prep Sports Roundup",
+      "url": "https://coronashoutouts.com/articles/prep-sports-roundup",
+      "publisher": "Corona Shoutouts",
+      "retrieved_at": "2026-12-03",
+      "supports": "Published internal sports index destination"
+    }
+  ],
+  "featured_image": {
+    "status": "rights-cleared",
+    "role": "featured",
+    "direct_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/CORONA_HIGH_SCHOOL%2C_RIVERSIDE_COUNTY%2C_CA.jpg/1280px-CORONA_HIGH_SCHOOL%2C_RIVERSIDE_COUNTY%2C_CA.jpg",
+    "source_page": "https://commons.wikimedia.org/wiki/File:CORONA_HIGH_SCHOOL,_RIVERSIDE_COUNTY,_CA.jpg",
+    "creator": "JERRYE & ROY KLOTZ, M.D.",
+    "license": "Creative Commons Attribution-ShareAlike 4.0 International",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "credit": "Photo by Jerrye and Roy Klotz, M.D., CC BY-SA 4.0, via Wikimedia Commons",
+    "restrictions": "Attribution and license link required; adaptations must use a compatible share-alike license",
+    "alt": "Historic Civic Center building on West Sixth Street in Corona California",
+    "caption": "Corona’s Historic Civic Center, the site of Sunday’s celebration.",
+    "direct_image_url_accessible": true
+  },
+  "side_image": {
+    "status": "rights-cleared",
+    "role": "side",
+    "direct_url": "https://upload.wikimedia.org/wikipedia/commons/3/3b/Festive_Decor.jpg",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Festive_Decor.jpg",
+    "creator": "Barkathnisa Ashaqilahi",
+    "license": "CC0 1.0 Universal Public Domain Dedication",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "credit": "Photo by Barkathnisa Ashaqilahi, CC0, via Wikimedia Commons",
+    "restrictions": "Illustrative image only; do not represent it as a Dos Lagos photograph",
+    "alt": "Illustrative display of colorful outdoor Christmas lights",
+    "caption": "Illustrative Christmas lights; not a photograph of the Dos Lagos event.",
+    "direct_image_url_accessible": true
+  },
+  "inline_images": [
+    {
+      "position": 1,
+      "status": "rights-cleared",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Festive_Decor.jpg",
+      "creator": "Barkathnisa Ashaqilahi",
+      "license": "CC0 1.0 Universal Public Domain Dedication",
+      "rights_evidence": "The Wikimedia Commons file page records the creator’s CC0 public-domain dedication.",
+      "direct_url_accessible": true,
+      "is_placeholder": false
+    },
+    {
+      "position": 2,
+      "status": "rights-cleared",
+      "source_page": "https://commons.wikimedia.org/wiki/File:CORONA_HIGH_SCHOOL,_RIVERSIDE_COUNTY,_CA.jpg",
+      "creator": "JERRYE & ROY KLOTZ, M.D.",
+      "license": "Creative Commons Attribution-ShareAlike 4.0 International",
+      "rights_evidence": "The Wikimedia Commons file page identifies the uploader’s own work and states the CC BY-SA 4.0 terms.",
+      "direct_url_accessible": true,
+      "is_placeholder": false
+    }
+  ],
+  "counts": {
+    "word_count": 708,
+    "opening_word_count": 54,
+    "meta_description_characters": 118,
+    "inline_figure_count": 2,
+    "inline_image_count": 2,
+    "image_placeholder_count": 0,
+    "verified_scheduled_activities": 4
+  },
+  "link_verification": [
+    {
+      "label": "Dos Lagos official ticket page",
+      "url": "https://tickets.doslagoschristmas.com/",
+      "status": "verified available with weather notice on 2026-12-03"
+    },
+    {
+      "label": "Corona Weather Hub",
+      "url": "/a/corona-weather",
+      "status": "publisher-provided route; manual production preview required"
+    },
+    {
+      "label": "Corona prep sports roundup",
+      "url": "/articles/prep-sports-roundup",
+      "status": "published destination verified on 2026-12-03"
+    }
+  ],
+  "coverage_gaps": [
+    "No separate Dos Lagos Amphitheater program was verified for December 4-6.",
+    "No separately scheduled City park activity for December 4-6 appeared on the official calendar reviewed December 3.",
+    "The library listings do not state fees, registration requirements or remaining capacity.",
+    "The City Holiday Lighting listing does not publish an ending time and does not clearly state whether its on-page registration control is required for free general admission.",
+    "The Dos Lagos ticket page warns that Friday and Saturday weather updates are pending; hours and availability must be rechecked before publication or travel.",
+    "The Christmas-lights image is illustrative and is not a photograph of the Dos Lagos event."
+  ],
+  "remaining_gaps": [
+    "Preview the publisher-provided Corona Weather Hub route in the production environment.",
+    "Reconfirm the Dos Lagos weather status, operating hours and ticket availability before publication.",
+    "Confirm whether advance registration is required for the City Holiday Lighting Celebration and check for an updated ending time.",
+    "Obtain human editorial approval before any Letterman insertion or publication."
+  ],
+  "handoff": {
+    "destination": "GitHub repository handoff for Hermes/OpenClaw/Letterman consumption",
+    "direct_letterman_delivery_configured": false,
+    "api_status": "draft",
+    "auto_publish": false,
+    "human_approval_required": true
+  }
+}
