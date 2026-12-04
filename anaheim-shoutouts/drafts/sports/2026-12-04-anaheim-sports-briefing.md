@@ -3,7 +3,7 @@
 - **Publication:** Anaheim Shoutouts — *Anaheim Sports Today*
 - **Dateline:** Friday, December 4, 2026 (America/Los_Angeles)
 - **Reporting window:** Past 24 hours: Thursday, December 3, 2026, 6:00 a.m. through Friday, December 4, 2026, 6:00 a.m. Pacific Time.
-- **Word count:** 1,199
+- **Word count:** 1,174
 - **Sources retrieved:** MaxPreps pages for Anaheim, Canyon, Katella, Magnolia, Western, Savanna, Loara and Foothill; City of Anaheim youth-sports page. See Sources.
 - **Status:** DRAFT only; no publication, submission, or scheduling.
 - **Readiness:** READINESS: PARTIAL — MANUAL REVIEW REQUIRED.
