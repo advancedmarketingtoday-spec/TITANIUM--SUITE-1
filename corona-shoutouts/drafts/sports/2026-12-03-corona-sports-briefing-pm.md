@@ -1,7 +1,7 @@
 # TITLE and EDITOR METADATA
 
 - **Working title:** Corona Sports Today — Afternoon: Thursday’s local board awaits verified finals
-- **Word count:** 1,329 (article body and editor-facing notes; source URLs excluded)
+- **Word count:** 1,195 (article body and editor-facing notes; source URLs excluded)
 - **Reporting window:** Thursday, December 3, 2026, 6:30 a.m.–about 6:15 p.m. PT (America/Los_Angeles)
 - **Sources retrieved:** Dec. 3 morning briefing; MaxPreps school, team, schedule and event pages for Corona, Centennial, Santiago, Norco and Eleanor Roosevelt; GoFan’s Corona school listing; Empire Soccer Club; AYSO Region 37.
 - **Status:** DRAFT only; no publication, submission, or scheduling.
@@ -22,8 +22,6 @@ Corona, Norco and Eastvale teams had a packed Thursday schedule across soccer, b
 This is a careful, results-first afternoon update. The Dec. 3 morning briefing already carried Wednesday’s confirmed local finals, including Corona girls soccer’s win at Colony, Roosevelt girls basketball’s win over Poly, Centennial girls soccer’s two home victories, Roosevelt girls soccer’s draw and Norco boys basketball’s San Bernardino result. Those outcomes are not repeated here because no correction was found.
 
 Several Thursday events were already underway or scheduled before the evening, but a listed matchup is not a final score. This edition keeps the distinction clear: only source-confirmed schedules appear below, and every local game without a posted official or MaxPreps result remains a coverage gap.
-
-The immediate handoff for Kobe is therefore short on final-score copy but strong on what can be checked next. Families will find correctly directed home/away listings, verified times, and a focused Eastvale youth-soccer note without guesses about outcomes, scorers or tournament locations.
 
 ## Today's Results So Far
 
@@ -51,8 +49,6 @@ The following were verified Thursday schedules as of the afternoon check. They a
 
 ## Players and Teams to Know
 
-There is no newly verified player-stat line to responsibly add this afternoon. The meaningful new context is schedule-based: Santiago’s girls soccer program has all three levels at home against El Dorado, while the boys basketball team has a 5:15 p.m. tournament meeting with Saint Louis. Those are opportunities to revisit later, not grounds for a player performance claim.
-
 Centennial’s Thursday board pairs a home boys soccer date against Villa Park with a 6 p.m. girls basketball tournament game against Moreno Valley. The Huskies’ girls basketball record and past tournament results do not forecast the current game; this draft keeps the event strictly on the verified schedule.
 
 Norco and Roosevelt share the most useful home/away clarity. Norco hosts Ramona in boys soccer but travels to Vista del Lago in girls basketball. Roosevelt’s soccer tournament game against Cajon is neutral, not a Mustangs home game, and its water polo and wrestling listings are at Roosevelt. That distinction will matter when results arrive.
@@ -68,7 +64,6 @@ No verified SilverLakes match, score, roster update or local-club announcement w
 ## Editor Notes
 
 - **Coverage gap:** Recheck MaxPreps or official school reporting for all Thursday soccer, basketball, water polo and wrestling results listed above.
-- **Coverage gap:** The Roosevelt/Cajon tournament venue and Santiago boys basketball tournament venue were not published in the retrieved sources.
 - **No correction:** No verified correction was found to a Dec. 3 morning-briefing final.
 - **Images:** Featured image none; inline images none. Do not add external images or embedded image URLs.
 - **Handoff status:** Keep as a draft-only Kobe/Letterman handoff. Do not publish, send or schedule.
@@ -83,4 +78,3 @@ No verified SilverLakes match, score, roster update or local-club announcement w
 - [Roosevelt/Cajon boys soccer listing](https://www.maxpreps.com/ca/soccer/match/cajon-san-bernardino-vs-roosevelt-eastvale/12-3-2026/?c=b2d31241-38f5-478a-a90d-8a4cf55cd51e) — confirms neutral tournament designation and varsity time.
 - [Corona GoFan school page](https://gofan.co/app/school/CA7913?referrer_name=scorebooklive) — Corona girls basketball and Roosevelt/Norco wrestling schedule listings.
 - [Empire Soccer Club](https://www.empiresoccerclub.org/) — Eastvale Spring 2027 registration details.
-- [AYSO Region 37](https://www.ayso37.org/) — Dec. 5 playoff-calendar check and absence of published pairings/fields.
