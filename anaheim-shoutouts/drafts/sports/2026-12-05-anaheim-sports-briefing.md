@@ -3,7 +3,7 @@
 - **Publication:** Anaheim Shoutouts — *Anaheim Sports Today*
 - **Dateline:** Saturday, December 5, 2026 (America/Los_Angeles)
 - **Reporting window:** Past 24 hours: Friday, December 4, 2026, 6:45 a.m. through Saturday, December 5, 2026, 6:45 a.m. Pacific Time.
-- **Word count:** 1245
+- **Word count:** 1140
 - **Sources retrieved:** MaxPreps result, team and schedule pages for Anaheim, Canyon, Katella, Magnolia, Western, Savanna, Loara and Foothill; City of Anaheim Community Services pages. See Sources.
 - **Status:** DRAFT only; no publication, submission, or scheduling.
 - **Readiness:** READINESS: PARTIAL — MANUAL REVIEW REQUIRED.
@@ -16,15 +16,15 @@ Anaheim Sports Today: Canyon Edges Edison, Savanna Keeps Building and Saturday�
 
 # DEK
 
-Canyon’s boys basketball team delivered a two-point home win Friday, and Savanna returned to the court in a non-league test. The early-morning results board remains incomplete, so this briefing reports only posted finals and clearly marks the games still awaiting a verified score.
+Canyon’s boys basketball team delivered a two-point home win Friday, and Savanna returned to the court in a non-league test. The early results board is incomplete; only posted finals appear here.
 
 # LEAD
 
-The final margin was slim, but the Canyon Comanches found their way to another win Friday night. MaxPreps posts Canyon’s 53–51 home victory over Edison and lists the Comanches at 7–2. It is the kind of close, early-season finish that gives a team a useful test while preserving the upbeat momentum of a strong start. [S1]
+The final margin was slim, but the Canyon Comanches found their way to another win Friday night. MaxPreps posts Canyon’s 53–51 home victory over Edison and lists the Comanches at 7–2. The close finish is a valuable early-season test. [S1]
 
-Savanna’s posted schedule now includes a 55–40 home final against Calvary Chapel. The score does not tell every story from a game, and no individual statistics are currently shown, but the Rebels were back on their home floor and have another verified opportunity Saturday afternoon. [S2]
+Savanna’s posted schedule now includes a 55–40 home final against Calvary Chapel. No individual statistics are posted; the Rebels return Saturday afternoon. [S2]
 
-Several Friday games involving Anaheim-area schools remained without a posted final when this report was prepared. That includes Katella at Saddleback and Western’s home game against King. They are not described as results below; the coverage gaps are explicit so the Kobe/Letterman handoff stays accurate.
+Several Friday games involving Anaheim-area schools remained without a posted final when this report was prepared. Katella at Saddleback and Western–King are coverage gaps until posted.
 
 ## Last Night's Results
 
@@ -60,9 +60,9 @@ Several Friday games involving Anaheim-area schools remained without a posted fi
 
 ## Around the Community
 
-Anaheim Community Services’ Winter 2027 Activity Guide is available online, with registration through the city’s play portal. The city says Anaheim residents under 18 who need financial assistance may be eligible for youth scholarships for Community Services classes and programs, with funding first-come, first-served and subject to availability. [S10]
+Anaheim Community Services’ Winter 2027 Activity Guide is available online, with registration through the city’s play portal. Anaheim residents under 18 may be eligible for youth scholarships, subject to funding availability. [S10]
 
-For families looking for a school-break option that includes movement and games, the city’s CampVenture page says fall and winter registration is open for children ages 6–12. Its seasonal camps include sports, games and activities at the Downtown Anaheim Community Center and Peralta Canyon Park; registration closes at noon on the Friday before a camp week. [S11]
+For families looking for a school-break option that includes movement and games, the city’s CampVenture page says fall and winter registration is open for children ages 6–12. Camps include sports and games at Downtown Anaheim Community Center and Peralta Canyon Park. [S11]
 
 ## Editor Notes
 
