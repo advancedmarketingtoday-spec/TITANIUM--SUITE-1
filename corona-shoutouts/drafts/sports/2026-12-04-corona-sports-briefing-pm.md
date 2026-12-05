@@ -1,7 +1,7 @@
 # TITLE and EDITOR METADATA
 
 - **Working title:** Corona Sports Today — Afternoon: Friday games await verified results
-- **Word count:** 1,293 (article body and editor-facing notes; source URLs excluded)
+- **Word count:** 1,177 (article body and editor-facing notes; source URLs excluded)
 - **Reporting window:** Friday, December 4, 2026, 6:30 a.m.–about 6:15 p.m. PT (America/Los_Angeles)
 - **Sources retrieved:** Dec. 4 morning briefing; MaxPreps school, team, schedule, event and score pages for Corona, Centennial, Santiago, Norco and Eleanor Roosevelt; GoFan; Empire Soccer Club; SilverLakes; AYSO Region 37.
 - **Status:** DRAFT only; no publication, submission, or scheduling.
@@ -18,8 +18,6 @@ Corona Sports Today — Afternoon: Friday games await verified results
 Friday’s Corona-area board includes basketball, soccer and a Corona girls water polo tournament match, but the accessible primary feeds had not posted a new local final by the afternoon cutoff. This handoff keeps Friday schedules separate from confirmed results already included in the morning briefing.
 
 # LEAD
-
-The Dec. 4 morning briefing already reported Thursday’s confirmed local results, including Centennial girls soccer’s 5-1 home win, Corona boys basketball’s 64-54 victory over Cajon, Santiago girls basketball’s 66-29 win at Fullerton and Norco girls soccer’s 3-0 road win at Gahr. Those results are not repeated in this afternoon edition because no score correction was found.
 
 At about 6:15 p.m., the current MaxPreps pages still displayed Friday matchups as previews or active schedule entries rather than source-confirmed finals. That includes Centennial’s basketball doubleheader, Santiago’s tournament basketball and soccer listings, Norco’s girls soccer and basketball games, Roosevelt’s tournament events and Corona’s water polo tournament entry.
 
@@ -50,8 +48,6 @@ The following Friday, Dec. 4 listings are confirmed schedules only; no predictio
 - **Roosevelt girls basketball vs. El Dorado — 4:30 p.m., tournament site not published in the retrieved score listing.** Treat location and result as pending until the school or tournament posts them.
 
 ## Players and Teams to Know
-
-No fresh verified player-stat line was posted after the morning briefing, so this section stays with genuinely new schedule context. Centennial’s girls basketball team is listed for a 6 p.m. visit to JSerra Catholic, while the boys are listed away against Miami at 5 p.m. Both directional labels come from MaxPreps and should remain as listed until a final appears.
 
 Norco girls soccer brings the clearest fresh form context into Friday: the morning briefing verified the Cougars at 2-0 after two opening shutouts. Their 5:30 p.m. visit to Mark Keppel is a confirmed schedule item, not a prediction or a claim that the match is complete.
 
