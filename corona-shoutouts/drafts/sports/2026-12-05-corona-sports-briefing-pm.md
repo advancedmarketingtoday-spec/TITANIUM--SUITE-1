@@ -1,7 +1,7 @@
 # TITLE and EDITOR METADATA
 
 - **Working title:** Corona Sports Today — Afternoon: Saturday board remains result-first
-- **Word count:** 1,207 (article body and editor-facing notes; source URLs excluded)
+- **Word count:** 1,189 (article body and editor-facing notes; source URLs excluded)
 - **Reporting window:** Saturday, December 5, 2026, 6:30 a.m.–about 6:15 p.m. PT (America/Los_Angeles)
 - **Sources retrieved:** MaxPreps team, event and score pages for Corona, Centennial, Santiago, Norco and Eleanor Roosevelt; SilverLakes Winter Cup; Empire Soccer Club; AYSO Region 37.
 - **Status:** DRAFT only; no publication, submission, or scheduling.
@@ -53,7 +53,7 @@ No new verified player-stat line was available in the afternoon sources, so no i
 
 Santiago girls basketball’s evening visit to Sunny Hills is the clearest later Saturday basketball listing. Santiago is the listed visitor, and the schedule labels the game tournament play. The report makes no assumption about the tournament site beyond the opponent’s home designation.
 
-Centennial’s boys basketball schedule lists an 8 p.m. game at Petersburg, while the boys soccer program’s home event with Hillcrest had no accessible final. Those are two separate schedule notes; the lack of a score in one does not say anything about the other.
+Centennial’s boys basketball schedule lists an 8 p.m. game at Petersburg, while the boys soccer program’s home event with Hillcrest had no accessible final.
 
 ## Eastvale Soccer
 
