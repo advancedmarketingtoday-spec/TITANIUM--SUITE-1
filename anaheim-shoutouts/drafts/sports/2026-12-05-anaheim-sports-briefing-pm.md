@@ -1,7 +1,7 @@
 ## TITLE and EDITOR METADATA
 
 - **Working title:** Anaheim Sports Today — Afternoon | Saturday, December 5, 2026
-- **Word count:** 1225
+- **Word count:** 1157
 - **Reporting window:** Saturday, December 5, 2026, 6:40 a.m. through approximately 6:15 p.m. Pacific
 - **Sources retrieved:** The Dec. 5 morning briefing; MaxPreps state-scoreboard, team, schedule and matchup pages for Savanna, Foothill, Anaheim, Katella, Canyon, Magnolia, Western and Loara; official City of Anaheim community-calendar and youth-program pages.
 - **Status:** DRAFT only; no publication, submission, or scheduling.
@@ -20,11 +20,11 @@ The Dec. 5 morning briefing already covered Friday’s Canyon and Savanna finals
 
 ## Today's Results So Far
 
-- **Boys basketball — St. Margaret’s 69, Savanna 42; Saturday, December 5; Savanna High School, Anaheim; non-league.** MaxPreps’ California high-school basketball scoreboard lists St. Margaret’s 69 and Savanna 42 as final. Savanna’s schedule identifies the 1 p.m. game as a home contest, placing St. Margaret’s as the visiting team. **Key players:** no verified individual box score or leader information was available in the retrieved sources. **Takeaway:** the Rebels added another home non-league contest to a busy early-December stretch; the verified score will give the coaching staff and players a complete game to build on before Monday’s listed home date with Peninsula.
+- **Boys basketball — St. Margaret’s 69, Savanna 42; Saturday, December 5; Savanna High School, Anaheim; non-league.** MaxPreps’ California high-school basketball scoreboard lists St. Margaret’s 69 and Savanna 42 as final. Savanna’s schedule identifies the 1 p.m. game as a home contest, placing St. Margaret’s as the visiting team. **Key players:** no verified individual box score or leader information was available in the retrieved sources. **Takeaway:** the Rebels’ next listed home game is Monday against Peninsula.
 
-- **Score pending — Foothill boys basketball vs. Birmingham; Saturday, December 5, 10:30 a.m.; neutral-site tournament.** Foothill’s MaxPreps page lists the Knights against Birmingham in tournament play but had not posted a final in the pages checked. **Location:** neutral site; the retrieved listing did not identify a host court. **Key players:** no verified game statistics posted. **Takeaway:** do not add a winner, score, or statistical line until MaxPreps or an official school source records the final.
+- **Score pending — Foothill boys basketball vs. Birmingham; Saturday, December 5, 10:30 a.m.; neutral-site tournament.** Foothill’s MaxPreps page lists the Knights against Birmingham in tournament play but had not posted a final in the pages checked. **Location:** neutral site; the retrieved listing did not identify a host court.**Takeaway:** do not add a winner, score, or statistical line until MaxPreps or an official school source records the final.
 
-- **Score pending — Foothill girls water polo vs. San Clemente; Saturday, December 5, 10 a.m.** Foothill’s school listing shows the matchup, but the retrieved source did not supply a completed final. **Location:** not specified in the retrieved source. **Key players:** no verified statistics posted. **Takeaway:** keep the game in the follow-up queue rather than treating the schedule listing as a result.
+- **Score pending — Foothill girls water polo vs. San Clemente; Saturday, December 5, 10 a.m.** Foothill’s school listing shows the matchup, but the retrieved source did not supply a completed final. **Location:** not specified in the retrieved source.**Takeaway:** keep the game in the follow-up queue rather than treating the schedule listing as a result.
 
 ## Tonight's Games
 
@@ -34,7 +34,7 @@ The Dec. 5 morning briefing already covered Friday’s Canyon and Savanna finals
 
 - **Savanna Rebels:** The new Saturday result is the 69–42 home final against St. Margaret’s. Savanna’s next listed varsity boys basketball game is home against Peninsula at 7 p.m. Monday. Individual player statistics remain unposted on the team page.
 
-- **Foothill Knights:** Foothill’s Saturday boys basketball tournament matchup with Birmingham and girls water polo matchup with San Clemente were on the board, but neither had a verified final in the available source check. The Knights’ next listed boys basketball game is against San Clemente on Monday at 7 p.m.
+- **Foothill Knights:** Foothill’s Saturday boys basketball tournament matchup with Birmingham and girls water polo matchup with San Clemente were on the board, but neither had a verified final in the available source check. The next listed boys basketball game is Monday against San Clemente.
 
 - **Anaheim Colonists:** No new verified Saturday final was located. Anaheim boys basketball next lists a 6:30 p.m. Monday home game with Huntington Beach; the team page still shows no player statistics entered.
 
@@ -46,9 +46,9 @@ The Dec. 5 morning briefing already covered Friday’s Canyon and Savanna finals
 
 ## Around the Community
 
-Anaheim’s official community calendar lists the Varsity Spirit 2026 One Up SoCal Nationals at the Anaheim Convention Center, 800 W. Katella Ave., on Saturday, December 5. The city directs attendees to the event website for show hours and additional information. It is a verified sports-community gathering in the heart of Anaheim’s convention district.
+Anaheim’s official community calendar lists the Varsity Spirit 2026 One Up SoCal Nationals at the Anaheim Convention Center, 800 W. Katella Ave., on Saturday, December 5. The city directs attendees to the event website for show hours.
 
-For families looking for ongoing youth recreation options, the City of Anaheim says youth sports camps, clinics and leagues are offered seasonally throughout the year, with current choices available through the city’s online activities guide. Anaheim S.T.A.R.S. is also a free drop-in program for children ages 5–16 that combines study time, arts, recreation and sports at sites across the city.
+For families looking for ongoing youth recreation options, the City of Anaheim says youth sports camps, clinics and leagues are offered seasonally throughout the year, with current choices available through the city’s online activities guide. Anaheim S.T.A.R.S. is a free drop-in program for children ages 5–16 combining study time, arts, recreation and sports.
 
 ## Editor Notes
 
