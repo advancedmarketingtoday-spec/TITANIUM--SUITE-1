@@ -13,7 +13,7 @@
 
 ## Anaheim Colonists
 
-- **Weekend recap — boys basketball:** Thursday, December 3, at Newport Christian — **Newport Christian 54, Anaheim 44, Final.** MaxPreps lists Anaheim as the away team; individual statistics are not entered. [S1]
+- **Weekend result status:** No Friday–Sunday MaxPreps final was retrieved for Anaheim in the covered sports. The most recent posted boys basketball final is Thursday, December 3, at Newport Christian; it is outside this weekend recap. [S1]
 - **Monday schedule — girls water polo:** Monday, December 7, 3:30 p.m. — Saddleback at Anaheim. [S2]
 - **Monday schedule — boys soccer:** Monday, December 7, 5:30 p.m. — Sunny Hills at Anaheim. [S2]
 - **Monday schedule — boys basketball:** Monday, December 7, 6:30 p.m. — Huntington Beach at Anaheim. [S2]
