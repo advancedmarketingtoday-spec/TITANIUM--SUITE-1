@@ -1,0 +1,169 @@
+{
+  "status": "draft",
+  "api_status": "draft",
+  "publication": "Corona Shoutouts",
+  "title": "Friends of the Corona Public Library Turn Donated Books Into Local Support",
+  "date": "2026-12-08",
+  "timezone": "America/Los_Angeles",
+  "generated_at": "2026-12-08T07:00:00-08:00",
+  "theme": "Corona Local Business & Community Spotlight",
+  "seo_summary": "Meet the volunteers behind the Friends of the Corona Public Library and learn how to shop, donate books, join or help.",
+  "readiness": "READY FOR HUMAN REVIEW — DRAFT ONLY",
+  "publication_readiness": "READY AFTER HUMAN APPROVAL",
+  "delivery": {
+    "method": "GitHub handoff for Hermes/OpenClaw/Letterman consumption",
+    "direct_letterman_delivery_configured": false,
+    "published": false,
+    "newsletter_sent": false
+  },
+  "sources": [
+    {
+      "name": "City of Corona — Community Services Volunteer Opportunities",
+      "url": "https://www.coronaca.gov/i-want-to/volunteer-opportunities/community-services-volunteer-opportunities",
+      "retrieved": "2026-12-08",
+      "supports": [
+        "Friends volunteer role is for adults age 18 and older",
+        "Friends volunteers may sort, price and sell BookShop materials",
+        "Friends is a nonprofit located within the library building"
+      ]
+    },
+    {
+      "name": "City of Corona — Library",
+      "url": "https://www.coronaca.gov/departments/library",
+      "retrieved": "2026-12-08",
+      "supports": [
+        "Corona Public Library address",
+        "Current library hours and contact information"
+      ]
+    },
+    {
+      "name": "City of Corona — Non-Profit Organizations",
+      "url": "https://www.coronaca.gov/community/getting-involved/non-profits",
+      "retrieved": "2026-12-08",
+      "supports": [
+        "Independent 501(c)(3) support-group description",
+        "Friends projects and library support activities"
+      ]
+    },
+    {
+      "name": "Friends of the Corona Public Library — BookShop",
+      "url": "https://friendsofthecoronapubliclibrary.com/book-shop/",
+      "retrieved": "2026-12-08",
+      "supports": [
+        "BookShop founding year and operating model",
+        "Posted BookShop hours",
+        "Donation handling and reported annual sales range"
+      ],
+      "note": "The annual sales range is attributed to the nonprofit and was not independently audited by Corona Shoutouts."
+    },
+    {
+      "name": "Friends of the Corona Public Library — Volunteer",
+      "url": "https://friendsofthecoronapubliclibrary.com/volunteer/",
+      "retrieved": "2026-12-08",
+      "supports": [
+        "Volunteer-run structure",
+        "City application and orientation process",
+        "Next listed orientation date, time and room"
+      ]
+    },
+    {
+      "name": "Friends of the Corona Public Library — Adopt-a-Book",
+      "url": "https://friendsofthecoronapubliclibrary.com/adopt-a-book/",
+      "retrieved": "2026-12-08",
+      "supports": [
+        "Adopt-a-Book participation route",
+        "Donation delivery options"
+      ]
+    }
+  ],
+  "featured_image": {
+    "status": "rights-cleared",
+    "direct_url": "https://upload.wikimedia.org/wikipedia/commons/4/41/CoronaCA.jpg",
+    "source_page": "https://commons.wikimedia.org/wiki/File:CoronaCA.jpg",
+    "creator": "FredBren",
+    "license": "Public domain dedication by copyright holder",
+    "permission_evidence": "Wikimedia Commons source page states that the copyright holder released the work into the public domain worldwide.",
+    "credit": "FredBren / Wikimedia Commons, public domain",
+    "restrictions": "No copyright restrictions stated; caption must preserve the 2008 archival context.",
+    "alt": "View across Corona California toward the San Gabriel Mountains in 2008",
+    "caption": "An archival 2008 view of Corona, with the 91 and 15 interchange in the foreground.",
+    "accessibility_checked": "2026-12-08"
+  },
+  "side_image": {
+    "status": "rights-cleared",
+    "direct_url": "https://upload.wikimedia.org/wikipedia/commons/d/d5/Bookshelves_at_the_library.jpg",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Bookshelves_at_the_library.jpg",
+    "creator": "Westcott Phillip, U.S. Fish and Wildlife Service",
+    "license": "Public domain dedication by author",
+    "permission_evidence": "Wikimedia Commons source page states that the author released the work into the public domain worldwide.",
+    "credit": "Westcott Phillip, U.S. Fish and Wildlife Service / Wikimedia Commons, public domain",
+    "restrictions": "Must be labeled illustrative; it was not photographed at Corona Public Library.",
+    "alt": "Illustrative rows of books on public library shelves",
+    "caption": "Illustrative public-domain photo of library shelves; this image was not taken at Corona Public Library.",
+    "accessibility_checked": "2026-12-08"
+  },
+  "inline_images": [
+    {
+      "position": 1,
+      "status": "rights-cleared",
+      "direct_url": "https://upload.wikimedia.org/wikipedia/commons/4/41/CoronaCA.jpg",
+      "source_page": "https://commons.wikimedia.org/wiki/File:CoronaCA.jpg",
+      "creator": "FredBren",
+      "license": "Public domain dedication by copyright holder",
+      "credit": "FredBren / Wikimedia Commons, public domain",
+      "rights_evidence": "Public-domain statement on source page",
+      "restrictions": "Preserve archival date and location context"
+    },
+    {
+      "position": 2,
+      "status": "rights-cleared",
+      "direct_url": "https://upload.wikimedia.org/wikipedia/commons/d/d5/Bookshelves_at_the_library.jpg",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Bookshelves_at_the_library.jpg",
+      "creator": "Westcott Phillip, U.S. Fish and Wildlife Service",
+      "license": "Public domain dedication by author",
+      "credit": "Westcott Phillip, U.S. Fish and Wildlife Service / Wikimedia Commons, public domain",
+      "rights_evidence": "Public-domain statement on source page",
+      "restrictions": "Label as illustrative and not photographed at Corona Public Library"
+    }
+  ],
+  "counts": {
+    "word_count": 573,
+    "inline_photo_count": 2,
+    "inline_photo_placeholder_count": 0,
+    "featured_image_count": 1,
+    "source_count": 6,
+    "internal_link_count": 2
+  },
+  "link_verification": {
+    "weather_hub": {
+      "href": "/a/corona-weather",
+      "status": "publisher-provided route; automated retrieval unavailable",
+      "checked": "2026-12-08",
+      "review_action": "Confirm in Letterman preview before publication."
+    },
+    "sports_briefing": {
+      "href": "/articles/prep-sports-roundup",
+      "absolute_url": "https://coronashoutouts.com/articles/prep-sports-roundup",
+      "status": "verified published category page",
+      "checked": "2026-12-08"
+    },
+    "image_urls": {
+      "status": "both direct image URLs accessible",
+      "checked": "2026-12-08"
+    }
+  },
+  "quality_checks": {
+    "answer_first_opening_40_to_60_words": true,
+    "meta_description_under_155_characters": true,
+    "exactly_two_inline_figures": true,
+    "specific_supported_local_details": true,
+    "draft_status_explicit": true,
+    "no_unverified_business_rating_claim": true,
+    "recent_draft_duplicate_check": "No Friends of the Corona Public Library or Corona Heritage Park spotlight was found in the repository search."
+  },
+  "remaining_gaps": [
+    "Weather Hub route could not be retrieved by the automated checker; confirm it in the Letterman preview.",
+    "Human editor should reconfirm BookShop hours and the January 18, 2027 volunteer orientation before publication.",
+    "The $90,000 to $100,000 annual BookShop sales range is self-reported by the Friends and has not been independently audited by Corona Shoutouts."
+  ]
+}
