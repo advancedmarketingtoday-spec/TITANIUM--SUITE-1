@@ -69,9 +69,9 @@ inline_image_count: 0
 
 ## King Wolves (Riverside)
 
-- **Girls soccer, varsity — Monday, Dec. 7: King 5, Murrieta Valley 0 — Final, at King.** MaxPreps lists King as the home team.
-- **Girls soccer, JV — Monday, Dec. 7: King 5, Murrieta Valley 0 — Final, at King.** MaxPreps lists King as the home team.
-- **Girls soccer, freshman — Monday, Dec. 7: King 2, Murrieta Valley 2 — Final, at King.**
+- **Girls soccer, varsity — Monday, Dec. 7: Murrieta Valley at King, 5 p.m. — MISSING.** The school page displayed the matchup but did not mark it Final in the available sweep.
+- **Girls soccer, JV — Monday, Dec. 7: Murrieta Valley at King, 3:15 p.m. — MISSING.** No final marker was available.
+- **Girls soccer, freshman — Monday, Dec. 7: Murrieta Valley at King, 3:15 p.m. — MISSING.** No final marker was available.
 - **Boys basketball — Monday, Dec. 7:** no game or final posted.
 - **Girls basketball — Monday, Dec. 7:** no game or final posted.
 - **Boys soccer — Monday, Dec. 7:** no game or final posted.
@@ -98,6 +98,7 @@ inline_image_count: 0
 - Norco girls soccer vs. La Sierra — **IN PROGRESS; score not shown**.
 - Roosevelt boys basketball vs. Norte Vista — **IN PROGRESS; score not shown**.
 - Roosevelt boys soccer varsity vs. Villa Park — **MISSING**.
+- King girls soccer vs. Murrieta Valley — **MISSING; no final marker in the available feed**.
 - All wrestling results require a school or league verification; none was posted in this sweep.
 
 ## Sources
