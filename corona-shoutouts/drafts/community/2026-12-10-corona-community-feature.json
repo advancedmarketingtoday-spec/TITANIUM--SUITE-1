@@ -1,0 +1,175 @@
+{
+  "status": "draft",
+  "api_status": "draft",
+  "publication": "Corona Shoutouts",
+  "title": "Corona Weekend Planner",
+  "date": "2026-12-10",
+  "weekend_dates": [
+    "2026-12-12",
+    "2026-12-13"
+  ],
+  "timezone": "America/Los_Angeles",
+  "generated_at": "2026-12-10T07:01:59-08:00",
+  "theme": "Dos Lagos & Corona Weekend Planner",
+  "seo_summary": "Plan Corona's December 12-13 weekend with Dos Lagos lights, a Citrus Park food festival and Corona Public Library maker time.",
+  "readiness": "BLOCKED — MISSING CLEARED IMAGES",
+  "publication_readiness": "NOT READY FOR PUBLICATION",
+  "delivery": {
+    "method": "GitHub handoff for Hermes/OpenClaw/Letterman consumption",
+    "direct_letterman_delivery_configured": false,
+    "published": false,
+    "newsletter_sent": false
+  },
+  "source_policy": {
+    "urls_in_output": false,
+    "note": "Source names and retrieval dates are retained without addresses to follow the no-links editorial rule."
+  },
+  "sources": [
+    {
+      "name": "The Shops at Dos Lagos event calendar and Christmas Light Show event page",
+      "retrieved": "2026-12-10",
+      "supports": [
+        "Venue address",
+        "Operating weekends",
+        "Family attraction details",
+        "No separate Amphitheater event shown for December 12-13"
+      ]
+    },
+    {
+      "name": "Dos Lagos Christmas Light Show official ticket portal and terms",
+      "retrieved": "2026-12-10",
+      "supports": [
+        "December 12 and 13 ticket availability",
+        "Ticketed operating hours",
+        "Age and admission rules",
+        "Included activities"
+      ]
+    },
+    {
+      "name": "Corona Public Library official LibCal Open Create listing",
+      "retrieved": "2026-12-10",
+      "supports": [
+        "December 12 date",
+        "10 a.m. to 1:30 p.m. Pacific time",
+        "Age 13 and older",
+        "Makerspace equipment examples"
+      ]
+    },
+    {
+      "name": "City of Corona Library page",
+      "retrieved": "2026-12-10",
+      "supports": [
+        "Corona Public Library address",
+        "Saturday building hours"
+      ]
+    },
+    {
+      "name": "Asian Glow Fest organizer listing",
+      "retrieved": "2026-12-10",
+      "supports": [
+        "Festival dates and daily hours",
+        "Citrus Park location",
+        "Free all-ages admission",
+        "Free parking and vendor description"
+      ]
+    },
+    {
+      "name": "City of Corona Citrus Park directory",
+      "retrieved": "2026-12-10",
+      "supports": [
+        "Citrus Park address",
+        "Regular park amenities"
+      ]
+    }
+  ],
+  "featured_image": {
+    "status": "missing",
+    "direct_url": null,
+    "source_page": null,
+    "creator": null,
+    "license": null,
+    "permission_evidence": null,
+    "credit": null,
+    "restrictions": "A direct image address cannot be carried under the no-URL output rule.",
+    "requested_alt": "Holiday lights and family attractions at The Shops at Dos Lagos in Corona CA",
+    "requested_caption": "Rights-cleared view of the 2026 Dos Lagos Christmas Light Show or The Shops at Dos Lagos after dark."
+  },
+  "side_image": {
+    "status": "missing",
+    "direct_url": null,
+    "source_page": null,
+    "creator": null,
+    "license": null,
+    "permission_evidence": null,
+    "credit": null,
+    "restrictions": "A direct image address cannot be carried under the no-URL output rule.",
+    "requested_alt": "Families gathering at Citrus Park in Corona California for an outdoor community festival",
+    "requested_caption": "Rights-cleared image of Citrus Park or the 2026 Corona Asian Food Festival."
+  },
+  "inline_images": [
+    {
+      "position": 1,
+      "status": "placeholder",
+      "placeholder": "[IMAGE_URL]",
+      "rights_evidence": "missing",
+      "publication_approved": false
+    },
+    {
+      "position": 2,
+      "status": "placeholder",
+      "placeholder": "[IMAGE_URL]",
+      "rights_evidence": "missing",
+      "publication_approved": false
+    }
+  ],
+  "counts": {
+    "word_count": 485,
+    "opening_word_count": 55,
+    "inline_photo_count": 0,
+    "inline_photo_slot_count": 2,
+    "inline_photo_placeholder_count": 2,
+    "featured_image_count": 0,
+    "verified_activity_count": 3,
+    "source_count": 6,
+    "internal_link_count": 2,
+    "external_article_link_count": 0
+  },
+  "link_verification": {
+    "weather_hub": {
+      "href": "/a/corona-weather",
+      "status": "publisher-provided route; automated retrieval unavailable",
+      "checked": "2026-12-10",
+      "review_action": "Confirm in Letterman preview before publication."
+    },
+    "sports_briefing": {
+      "href": "/articles/prep-sports-roundup",
+      "status": "verified published category page",
+      "checked": "2026-12-10"
+    },
+    "external_links": {
+      "status": "none included by editorial rule",
+      "checked": "2026-12-10"
+    }
+  },
+  "quality_checks": {
+    "answer_first_opening_40_to_60_words": true,
+    "meta_description_under_155_characters": true,
+    "exactly_one_h1": true,
+    "h1_four_words_or_fewer": true,
+    "all_h2s_four_words_or_fewer": true,
+    "heading_levels_in_order": true,
+    "exactly_two_inline_figures": true,
+    "specific_supported_local_details": true,
+    "draft_status_explicit": true,
+    "external_source_links_absent": true,
+    "recent_draft_duplicate_check": "No December 12-13 weekend feature or Dos Lagos Christmas Light Show draft was found in repository search."
+  },
+  "remaining_gaps": [
+    "Two rights-cleared images are required before publication; direct image addresses were omitted under the no-URL output rule.",
+    "No separate Dos Lagos Amphitheater concert or movie was confirmed for December 12-13.",
+    "Open Create admission, registration requirement and equipment availability are unverified.",
+    "The Dos Lagos venue page and ticket portal show different operating windows; the article uses the current ticket portal hours.",
+    "Weather Hub route could not be retrieved by the automated checker; confirm it in the Letterman preview.",
+    "Human editor should reconfirm all event availability on December 11 or 12 before publication."
+  ]
+}
