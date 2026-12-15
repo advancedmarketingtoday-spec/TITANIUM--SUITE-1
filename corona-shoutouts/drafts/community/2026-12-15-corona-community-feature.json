@@ -1,0 +1,142 @@
+{
+  "status": "draft",
+  "publication": "Corona Shoutouts",
+  "title": "Corona Heritage Park",
+  "date": "2026-12-15",
+  "timezone": "America/Los_Angeles",
+  "generated_at": "2026-12-15T07:00:00-08:00",
+  "theme": "Corona Local Business & Community Spotlight",
+  "seo_summary": "Visit Corona Heritage Park for free local history, citrus gardens, art and a Saturday model railroad in Corona, California.",
+  "readiness": "BLOCKED — MISSING CLEARED IMAGES",
+  "answer_first": {
+    "required_word_range": "40-60",
+    "opening_word_count": 52,
+    "passed": true
+  },
+  "sources": [
+    {
+      "publisher": "Corona Heritage Foundation",
+      "page": "Corona Heritage Park and Museum home page",
+      "retrieved": "2026-12-15",
+      "supports": [
+        "nonprofit mission",
+        "free admission and parking",
+        "public hours",
+        "five-acre site",
+        "foundation established in 2000"
+      ]
+    },
+    {
+      "publisher": "Corona Heritage Foundation",
+      "page": "Plan Your Visit",
+      "retrieved": "2026-12-15",
+      "supports": [
+        "museum and gallery hours",
+        "Saturday model railroad hours",
+        "antique shop hours",
+        "garden features",
+        "1949 railroad display scope"
+      ]
+    },
+    {
+      "publisher": "Corona Heritage Foundation",
+      "page": "Museum",
+      "retrieved": "2026-12-15",
+      "supports": [
+        "donated collection",
+        "1937 company store",
+        "museum subjects and exhibits"
+      ]
+    },
+    {
+      "publisher": "Corona Heritage Foundation",
+      "page": "Get Involved",
+      "retrieved": "2026-12-15",
+      "supports": [
+        "Garden Club",
+        "Arts Colony membership",
+        "Model Railroad Society membership",
+        "community-service review"
+      ]
+    },
+    {
+      "publisher": "City of Corona",
+      "page": "Non-Profit Organizations",
+      "retrieved": "2026-12-15",
+      "supports": [
+        "volunteer-operated 501(c)(3) status",
+        "address",
+        "historic Foothill Lemon Ranch context",
+        "free public access"
+      ]
+    }
+  ],
+  "source_address_policy": "Source addresses omitted from all deliverables under the no-links output rule.",
+  "featured_image": {
+    "status": "missing",
+    "required_subject": "Wide exterior view of Corona Heritage Park with historic buildings and citrus landscaping",
+    "rights_status": "No publication permission or reusable license verified",
+    "credit": "pending",
+    "alt_text": "Historic Corona Heritage Park buildings and citrus gardens in Corona California"
+  },
+  "side_image": {
+    "status": "missing",
+    "required_subject": "Corona Model Railroad Society display depicting Corona around 1949",
+    "rights_status": "No publication permission or reusable license verified",
+    "credit": "pending",
+    "alt_text": "Corona Model Railroad Society exhibit showing 1949 Corona at Heritage Park"
+  },
+  "inline_images": [
+    {
+      "slot": 1,
+      "status": "placeholder",
+      "rights_status": "No publication permission or reusable license verified",
+      "credit": "pending",
+      "alt_text": "Historic Corona Heritage Park buildings and citrus gardens in Corona California"
+    },
+    {
+      "slot": 2,
+      "status": "placeholder",
+      "rights_status": "No publication permission or reusable license verified",
+      "credit": "pending",
+      "alt_text": "Corona Model Railroad Society exhibit showing 1949 Corona at Heritage Park"
+    }
+  ],
+  "counts": {
+    "article_words": 463,
+    "h1": 1,
+    "h2": 3,
+    "figure_slots": 2,
+    "actual_inline_photos": 0,
+    "image_placeholders": 2,
+    "internal_article_links": 2,
+    "external_links": 0
+  },
+  "link_verification": {
+    "weather_hub": "Provided internal destination retained; public category presence verified 2026-12-15.",
+    "prep_sports_roundup": "Published Corona Shoutouts category destination verified 2026-12-15.",
+    "external_sources_in_article": "none"
+  },
+  "quality_checks": {
+    "single_short_h1": true,
+    "short_ordered_h2s": true,
+    "answer_first_opening": true,
+    "positive_tone": true,
+    "local_specifics": true,
+    "no_invented_quotes_or_attendance": true,
+    "status_is_draft": true,
+    "exactly_two_figures": true,
+    "no_external_urls": true
+  },
+  "remaining_gaps": [
+    "Two inline photos need documented publication rights, credits and final image addresses.",
+    "A featured image needs documented publication rights, credit and a final image address.",
+    "A side image needs documented publication rights, credit and a final image address.",
+    "The draft requires human editorial approval before Letterman insertion or publication."
+  ],
+  "handoff": {
+    "target": "Hermes/OpenClaw/Letterman GitHub intake",
+    "direct_letterman_delivery": false,
+    "publication_authorized": false
+  }
+}
