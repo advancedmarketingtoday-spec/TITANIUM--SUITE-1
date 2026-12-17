@@ -1,0 +1,185 @@
+{
+  "status": "draft",
+  "publication": "Corona Shoutouts",
+  "title": "Corona Weekend Plans",
+  "date": "2026-12-17",
+  "timezone": "America/Los_Angeles",
+  "generated_at": "2026-12-17T07:01:36-08:00",
+  "theme": "Dos Lagos & Corona Weekend Planner",
+  "weekend_dates": [
+    "2026-12-19",
+    "2026-12-20"
+  ],
+  "seo_summary": "Plan Corona's December 19-20 weekend with a holiday giveback, toy-drive 5K, Dos Lagos lights and easy daytime stops.",
+  "readiness": "BLOCKED — MISSING CLEARED IMAGES",
+  "answer_first": {
+    "required_word_range": "40-60",
+    "opening_word_count": 52,
+    "passed": true
+  },
+  "sources": [
+    {
+      "publisher": "iD.A.Y.dream",
+      "page": "Events",
+      "retrieved": "2026-12-17",
+      "supports": [
+        "Holiday Giveback date",
+        "Holiday Giveback time",
+        "community-service framing"
+      ]
+    },
+    {
+      "publisher": "Excelsior Charter School",
+      "page": "Winter Family Resource Guide 2026-2027",
+      "retrieved": "2026-12-17",
+      "supports": [
+        "Holiday Giveback address",
+        "free admission",
+        "children's activities",
+        "gift availability",
+        "registration guidance"
+      ]
+    },
+    {
+      "publisher": "We Run Corona",
+      "page": "WRC Run the Lights 2",
+      "retrieved": "2026-12-17",
+      "supports": [
+        "5K and toy drive",
+        "date and time",
+        "address",
+        "registration availability",
+        "toy-purchase contribution"
+      ]
+    },
+    {
+      "publisher": "The Shops at Dos Lagos",
+      "page": "Christmas Comes Alive",
+      "retrieved": "2026-12-17",
+      "supports": [
+        "venue address",
+        "outdoor family format",
+        "season dates",
+        "absence of another listed weekend venue event"
+      ]
+    },
+    {
+      "publisher": "Dos Lagos Christmas Light Show",
+      "page": "Date-specific ticket portal",
+      "retrieved": "2026-12-17",
+      "supports": [
+        "December 19 and 20 hours",
+        "active ticket availability",
+        "included attractions",
+        "child admission policy",
+        "weather and operations notice"
+      ]
+    },
+    {
+      "publisher": "City of Corona",
+      "page": "Mountain Gate Park Directory",
+      "retrieved": "2026-12-17",
+      "supports": [
+        "park address",
+        "regular park amenities"
+      ]
+    },
+    {
+      "publisher": "City of Corona",
+      "page": "Corona Public Library and City Calendar",
+      "retrieved": "2026-12-17",
+      "supports": [
+        "library address",
+        "Saturday hours",
+        "Sunday closure",
+        "no visible dated December 19 program"
+      ]
+    },
+    {
+      "publisher": "Current weather service",
+      "page": "Corona weekend forecast",
+      "retrieved": "2026-12-17",
+      "supports": [
+        "Saturday forecast",
+        "Sunday forecast"
+      ]
+    }
+  ],
+  "source_urls": [],
+  "source_address_policy": "Source addresses omitted from all deliverables under the no-links output rule.",
+  "featured_image": {
+    "status": "missing",
+    "required_subject": "Corona family holiday activity during the December 19-20 weekend",
+    "rights_status": "No publication permission or reusable license verified",
+    "credit": "pending",
+    "alt_text": "Corona families enjoying a December community event"
+  },
+  "side_image": {
+    "status": "missing",
+    "required_subject": "Dos Lagos Christmas Light Show after dark",
+    "rights_status": "No publication permission or reusable license verified",
+    "credit": "pending",
+    "alt_text": "Christmas light displays at The Shops at Dos Lagos in Corona California"
+  },
+  "inline_images": [
+    {
+      "slot": 1,
+      "status": "placeholder",
+      "rights_status": "No publication permission or reusable license verified",
+      "credit": "pending",
+      "alt_text": "Corona families participating in a December community giving event"
+    },
+    {
+      "slot": 2,
+      "status": "placeholder",
+      "rights_status": "No publication permission or reusable license verified",
+      "credit": "pending",
+      "alt_text": "Christmas light displays at The Shops at Dos Lagos in Corona California"
+    }
+  ],
+  "counts": {
+    "article_words": 546,
+    "h1": 1,
+    "h2": 4,
+    "verified_scheduled_activities": 3,
+    "regular_amenity_updates": 2,
+    "figure_slots": 2,
+    "actual_inline_photos": 0,
+    "image_placeholders": 2,
+    "internal_article_links": 2,
+    "external_links": 0
+  },
+  "link_verification": {
+    "weather_hub": "User-provided internal destination retained; the public Corona Weather category was verified 2026-12-17.",
+    "prep_sports_roundup": "Published Corona Shoutouts category destination verified 2026-12-17.",
+    "external_sources_in_article": "none"
+  },
+  "quality_checks": {
+    "single_short_h1": true,
+    "short_ordered_h2s": true,
+    "answer_first_opening": true,
+    "positive_tone": true,
+    "local_specifics": true,
+    "events_distinguished_from_amenities": true,
+    "coverage_gaps_disclosed": true,
+    "no_invented_quotes_or_attendance": true,
+    "status_is_draft": true,
+    "exactly_two_figures": true,
+    "no_external_urls": true
+  },
+  "remaining_gaps": [
+    "Two inline photos need documented publication rights, credits and final image addresses.",
+    "A featured image needs documented publication rights, credit and a final image address.",
+    "A side image needs documented publication rights, credit and a final image address.",
+    "No separate Dos Lagos Amphitheater program was verified for December 19 or 20.",
+    "No dated Corona Public Library program was visible on the official City calendar for December 19.",
+    "No scheduled City park program was verified; Mountain Gate Park is included only as a regular amenity.",
+    "The Holiday Giveback age cutoff and live gift inventory are unverified.",
+    "The draft requires human editorial approval before Letterman insertion or publication."
+  ],
+  "handoff": {
+    "target": "Hermes/OpenClaw/Letterman GitHub intake",
+    "direct_letterman_delivery": false,
+    "publication_authorized": false
+  }
+}
