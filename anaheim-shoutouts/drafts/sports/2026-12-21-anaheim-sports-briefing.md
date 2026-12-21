@@ -78,6 +78,5 @@
 
 - Saturday, December 19, 2026 — Canyon at Villa Park boys basketball: MISSING.
 - Saturday, December 19, 2026 — Western at Fullerton boys basketball: MISSING.
-- Saturday, December 19, 2026 — additional scheduled lower-level results not marked FINAL: MISSING.
 - Wrestling — no verified Monday, December 21, 2026, meet or result listing for Anaheim, Canyon, Katella, Savanna, Western, Magnolia, Loara, or Foothill.
 - Competitive cheer — no verified Monday, December 21, 2026, event or result listing for Anaheim, Canyon, Katella, Savanna, Western, Magnolia, Loara, or Foothill.
