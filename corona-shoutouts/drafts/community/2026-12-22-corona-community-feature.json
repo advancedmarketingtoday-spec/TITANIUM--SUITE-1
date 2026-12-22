@@ -1,0 +1,120 @@
+{
+  "status": "draft",
+  "publication": "Corona Shoutouts",
+  "title": "Angels Over Cliffs",
+  "date": "2026-12-22",
+  "timezone": "America/Los_Angeles",
+  "generated_at": "2026-12-22T07:03:11-08:00",
+  "theme": "Corona Local Business & Community Spotlight",
+  "seo_summary": "Meet Angels Over Cliffs, a Corona nonprofit providing housing help, basic needs, education and caring volunteer support.",
+  "readiness": "BLOCKED — MISSING CLEARED IMAGES",
+  "source_address_policy": "Source addresses are intentionally omitted from all deliverables under the no-links editorial rule.",
+  "source_urls": [],
+  "sources": [
+    {
+      "source": "Angels Over Cliffs official website",
+      "page": "Home and mission overview",
+      "retrieved": "2026-12-22",
+      "supports": "Mission, Corona focus, partnerships and free client services"
+    },
+    {
+      "source": "Angels Over Cliffs official website",
+      "page": "Programs",
+      "retrieved": "2026-12-22",
+      "supports": "Housing navigation, motel and deposit assistance, basic needs, education, children's services and holiday programs"
+    },
+    {
+      "source": "Angels Over Cliffs official website",
+      "page": "2025 impact report",
+      "retrieved": "2026-12-22",
+      "supports": "People served, children served, housing outcomes, motel assistance, meals, education and sponsor-a-family counts"
+    },
+    {
+      "source": "Angels Over Cliffs official website",
+      "page": "Donation items and get-help guidance",
+      "retrieved": "2026-12-22",
+      "supports": "Seasonal winter-wear drive, year-round needs and Corona client eligibility"
+    },
+    {
+      "source": "Crossroads Christian Church official website",
+      "page": "Angels Over Cliffs service page",
+      "retrieved": "2026-12-22",
+      "supports": "Volunteer roles, supply donation location and listed office hours"
+    },
+    {
+      "source": "Corona Chamber of Commerce directory",
+      "page": "Angels Over Cliffs listing",
+      "retrieved": "2026-12-22",
+      "supports": "Local nonprofit and community-service listing"
+    }
+  ],
+  "featured_image": {
+    "status": "missing",
+    "rights": "not verified",
+    "required_subject": "Angels Over Cliffs volunteers or community support activity in Corona",
+    "alt_text": "Angels Over Cliffs volunteers supporting Corona residents",
+    "credit": "required before publication"
+  },
+  "side_image": {
+    "status": "missing",
+    "rights": "not verified",
+    "required_subject": "Winter wear or essential supplies collected for Corona families",
+    "alt_text": "Winter coats and essential supplies collected for Corona families",
+    "credit": "required before publication"
+  },
+  "inline_images": [
+    {
+      "position": 1,
+      "status": "placeholder",
+      "rights": "not verified",
+      "alt_text": "Angels Over Cliffs volunteers organizing community support in Corona California",
+      "caption": "Photo needed: a rights-cleared image of Angels Over Cliffs volunteers preparing supplies or serving Corona residents."
+    },
+    {
+      "position": 2,
+      "status": "placeholder",
+      "rights": "not verified",
+      "alt_text": "Winter coats and essential supplies collected for Corona families",
+      "caption": "Photo needed: a rights-cleared image of the Angels Over Cliffs winter-wear or essential-supplies collection."
+    }
+  ],
+  "counts": {
+    "article_words": 506,
+    "opening_words": 54,
+    "h1": 1,
+    "h2": 4,
+    "figures": 2,
+    "inserted_rights_cleared_inline_photos": 0,
+    "image_placeholders": 2,
+    "internal_article_links": 2,
+    "external_article_links": 0
+  },
+  "link_verification": {
+    "weather_hub": "Included as an internal publication link; editor should confirm availability before publication.",
+    "prep_sports_roundup": "Published Corona Shoutouts category verified on 2026-12-22.",
+    "external_sources_in_article": "none"
+  },
+  "quality_checks": {
+    "answer_first_opening_40_to_60_words": true,
+    "meta_description_under_155_characters": true,
+    "exactly_one_short_h1": true,
+    "all_h2_headings_four_words_or_fewer": true,
+    "exactly_two_inline_figures": true,
+    "explicit_draft_status": true,
+    "no_external_links_in_deliverables": true,
+    "no_fabricated_quotes_or_firsthand_claims": true,
+    "human_review_required": true
+  },
+  "remaining_gaps": [
+    "Two rights-cleared inline photos are required.",
+    "A rights-cleared featured image is required.",
+    "A rights-cleared side image is required.",
+    "An editor should reconfirm donation acceptance and office hours before publication.",
+    "Human approval is required before any Letterman publication step."
+  ],
+  "handoff": {
+    "destination": "GitHub draft intake for Hermes, OpenClaw and Letterman review",
+    "direct_letterman_delivery": false,
+    "publication_authorized": false
+  }
+}
