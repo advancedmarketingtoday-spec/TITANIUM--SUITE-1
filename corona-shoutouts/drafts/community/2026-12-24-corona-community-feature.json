@@ -1,0 +1,112 @@
+{
+  "status": "draft",
+  "publication": "Corona Shoutouts",
+  "title": "Corona After Christmas",
+  "date": "2026-12-24",
+  "timezone": "America/Los_Angeles",
+  "generated_at": "2026-12-24T07:00:59-08:00",
+  "theme": "Dos Lagos & Corona Weekend Planner",
+  "weekend": [
+    "2026-12-26",
+    "2026-12-27"
+  ],
+  "seo_summary": "Plan December 26 and 27 in Corona with the final Dos Lagos light shows, a library makerspace session and a Victoria Park outing.",
+  "readiness": "BLOCKED — MISSING CLEARED IMAGES",
+  "source_urls": [],
+  "sources": [
+    {
+      "publisher": "Dos Lagos Christmas Light Show",
+      "page": "Official event information and December 26 and 27 ticket pages",
+      "retrieved": "2026-12-24",
+      "verified": "Dates, ticket offers, hours, address, age policy, attractions and train"
+    },
+    {
+      "publisher": "The Shops at Dos Lagos",
+      "page": "Upcoming Events and Christmas Comes Alive",
+      "retrieved": "2026-12-24",
+      "verified": "Venue listing, no separate amphitheater listing for the weekend, conflicting planned hours"
+    },
+    {
+      "publisher": "Corona Public Library",
+      "page": "LibCal Open Create, December 26, and Christmas closure notice",
+      "retrieved": "2026-12-24",
+      "verified": "Session date, time, age minimum, room and holiday closure dates"
+    },
+    {
+      "publisher": "City of Corona",
+      "page": "Library and Victoria Park directory",
+      "retrieved": "2026-12-24",
+      "verified": "Library location and regular hours; park address and amenities"
+    },
+    {
+      "publisher": "Riverside Arts Council",
+      "page": "Festival of Lights",
+      "retrieved": "2026-12-24",
+      "verified": "Main Street programming, hours, free access and separate White Park admission"
+    },
+    {
+      "publisher": "City of Riverside",
+      "page": "City Hall contact information",
+      "retrieved": "2026-12-24",
+      "verified": "City Hall street address near the stage"
+    },
+    {
+      "publisher": "Corona Shoutouts",
+      "page": "Corona Weather and Prep Sports Roundup",
+      "retrieved": "2026-12-24",
+      "verified": "Verified internal fallback weather page and sports index"
+    }
+  ],
+  "featured_image": {
+    "status": "missing",
+    "subject": "Dos Lagos Christmas Light Show after dark",
+    "rights": "unverified"
+  },
+  "side_image": {
+    "status": "missing",
+    "subject": "Corona Public Library Innovation Center",
+    "rights": "unverified"
+  },
+  "inline_images": [
+    {
+      "slot": 1,
+      "status": "placeholder",
+      "rights": "unverified",
+      "alt": "Holiday light displays behind the playground at The Shops at Dos Lagos in Corona",
+      "caption": "Photo needed: a rights-cleared image of the Dos Lagos Christmas Light Show."
+    },
+    {
+      "slot": 2,
+      "status": "placeholder",
+      "rights": "unverified",
+      "alt": "Worktables and equipment inside the Corona Public Library Innovation Center",
+      "caption": "Photo needed: a rights-cleared image of the Corona Public Library makerspace."
+    }
+  ],
+  "counts": {
+    "article_words": 533,
+    "opening_words": 52,
+    "meta_characters": 128,
+    "scheduled_outings": 3,
+    "regular_outings": 1,
+    "inline_slots": 2,
+    "actual_inline_photos": 0,
+    "internal_links": 2,
+    "external_links": 0
+  },
+  "link_verification": {
+    "requested_weather_hub": "unverified; requested route was inaccessible, so verified Corona Weather category used",
+    "sports": "Verified public Prep Sports Roundup index"
+  },
+  "remaining_gaps": [
+    "No reusable license or permission verified for either inline photo, featured image or side image.",
+    "Dos Lagos venue page lists longer hours; use date-specific organizer ticket hours and reconfirm before publication.",
+    "Open Create fees, registration and equipment availability unverified.",
+    "Separate amphitheater show and Victoria Park holiday hours or scheduled programming unverified.",
+    "Source addresses omitted under the no-links rule."
+  ],
+  "handoff": {
+    "direct_letterman_delivery": false,
+    "publication_authorized": false
+  }
+}
