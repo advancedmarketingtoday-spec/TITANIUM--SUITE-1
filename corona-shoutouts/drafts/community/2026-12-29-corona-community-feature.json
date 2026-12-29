@@ -1,0 +1,93 @@
+{
+  "status": "draft",
+  "publication": "Corona Shoutouts",
+  "title": "Circle City Chorale",
+  "date": "2026-12-29",
+  "timezone": "America/Los_Angeles",
+  "generated_at": "2026-12-29T14:58:42.000Z",
+  "theme": "Corona Local Business & Community Spotlight",
+  "seo_summary": "Meet Corona’s Circle City Chorale and learn how to request a spring 2027 audition or help backstage with the Red Crew.",
+  "readiness": "BLOCKED — MISSING CLEARED IMAGES",
+  "source_urls": [],
+  "sources": [
+    {
+      "publisher": "Circle City Chorale",
+      "page": "History and About Us",
+      "retrieved": "2026-12-29",
+      "verified": "Founding, first concerts, roster and ensemble history, Dos Lagos and Fourth of July appearances"
+    },
+    {
+      "publisher": "Circle City Chorale",
+      "page": "Audition (Adults)",
+      "retrieved": "2026-12-29",
+      "verified": "Spring 2027 notice, audition requirements, scheduling and public phone"
+    },
+    {
+      "publisher": "Circle City Chorale",
+      "page": "Children’s Choir Auditions Sign-up",
+      "retrieved": "2026-12-29",
+      "verified": "Spring 2027 notice, ages, rehearsal hours and scheduling"
+    },
+    {
+      "publisher": "Circle City Chorale",
+      "page": "Red Crew and Photos",
+      "retrieved": "2026-12-29",
+      "verified": "Volunteer roles and admission; no applicable photo license or permission verified"
+    },
+    {
+      "publisher": "California Arts Council",
+      "page": "Circle City Chorale grantee profile",
+      "retrieved": "2026-12-29",
+      "verified": "Nonprofit community choir and local performances"
+    }
+  ],
+  "featured_image": {
+    "status": "missing",
+    "subject": "Circle City Chorale adult ensemble in concert",
+    "rights": "unverified"
+  },
+  "side_image": {
+    "status": "missing",
+    "subject": "Red Crew at a Corona concert",
+    "rights": "unverified"
+  },
+  "inline_images": [
+    {
+      "slot": 1,
+      "status": "placeholder",
+      "alt": "Circle City Chorale adult singers performing together in Corona",
+      "caption": "Photo needed: a rights-cleared performance image of the Circle City Chorale in Corona.",
+      "rights": "unverified"
+    },
+    {
+      "slot": 2,
+      "status": "placeholder",
+      "alt": "Circle City Chorale Red Crew volunteers setting up for a Corona concert",
+      "caption": "Photo needed: a rights-cleared image of Red Crew volunteers preparing a concert.",
+      "rights": "unverified"
+    }
+  ],
+  "counts": {
+    "article_words": 433,
+    "opening_words": 48,
+    "meta_characters": 118,
+    "inline_slots": 2,
+    "actual_inline_photos": 0,
+    "internal_links": 2,
+    "external_links": 0
+  },
+  "link_verification": {
+    "checked": "2026-12-29",
+    "weather": "Corona Weather Hub page accessible",
+    "sports": "Published Prep Sports Roundup index accessible"
+  },
+  "remaining_gaps": [
+    "Photo permissions and credits missing for both inline slots, featured image and side image.",
+    "Exact audition dates, times, street address, fees and remaining slots unverified.",
+    "Source addresses omitted under the no-links rule."
+  ],
+  "handoff": {
+    "direct_letterman_delivery": false,
+    "publication_authorized": false
+  }
+}
