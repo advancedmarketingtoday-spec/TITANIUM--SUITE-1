@@ -1,0 +1,120 @@
+{
+  "status": "draft",
+  "publication": "Corona Shoutouts",
+  "title": "Corona’s First January Weekend",
+  "date": "2026-12-31",
+  "timezone": "America/Los_Angeles",
+  "generated_at": "2026-12-31T15:02:50.000Z",
+  "theme": "Dos Lagos & Corona Weekend Planner",
+  "weekend": [
+    "2027-01-02",
+    "2027-01-03"
+  ],
+  "seo_summary": "Plan January 2 and 3 near Corona, CA, with Cars and Coffee at Dos Lagos, library Open Create, and a beginner bird walk.",
+  "readiness": "BLOCKED — MISSING CLEARED IMAGES",
+  "source_urls": [],
+  "sources": [
+    {
+      "publisher": "Cars and Coffee Corona",
+      "page": "Official show information",
+      "retrieved": "2026-12-31",
+      "verified": "Recurring hours, venue, rain policy, parking and audience"
+    },
+    {
+      "publisher": "LA Auto Show",
+      "page": "Cars and Coffee Corona, January 2",
+      "retrieved": "2026-12-31",
+      "verified": "Date-specific listing; local clock time cross-checked against organizer"
+    },
+    {
+      "publisher": "The Shops at Dos Lagos",
+      "page": "Upcoming Events",
+      "retrieved": "2026-12-31",
+      "verified": "No separate January 2 or 3 amphitheater listing found"
+    },
+    {
+      "publisher": "Corona Public Library and City of Corona",
+      "page": "Open Create, Library calendar and Library information",
+      "retrieved": "2026-12-31",
+      "verified": "Date, time, ages, venue and library hours"
+    },
+    {
+      "publisher": "San Bernardino Valley Audubon Society",
+      "page": "Field Trips",
+      "retrieved": "2026-12-31",
+      "verified": "Dated bird walk, meeting point, park fee and trip leader"
+    },
+    {
+      "publisher": "RivCoParks and City of Jurupa Valley",
+      "page": "Rancho Jurupa Regional Park",
+      "retrieved": "2026-12-31",
+      "verified": "Park admission and street address"
+    },
+    {
+      "publisher": "City of Corona",
+      "page": "Santana Park directory",
+      "retrieved": "2026-12-31",
+      "verified": "Address and regular amenities"
+    },
+    {
+      "publisher": "National Weather Service San Diego",
+      "page": "December 31 forecast discussion",
+      "retrieved": "2026-12-31",
+      "verified": "Regional shower trend into Saturday"
+    }
+  ],
+  "featured_image": {
+    "status": "missing",
+    "subject": "Cars and Coffee at Dos Lagos",
+    "rights": "unverified"
+  },
+  "side_image": {
+    "status": "missing",
+    "subject": "Rancho Jurupa Regional Park birding",
+    "rights": "unverified"
+  },
+  "inline_images": [
+    {
+      "slot": 1,
+      "status": "placeholder",
+      "alt": "Classic cars lined up at The Shops at Dos Lagos in Corona",
+      "caption": "Photo needed: a rights-cleared archival image of Cars and Coffee Corona at Dos Lagos.",
+      "rights": "unverified"
+    },
+    {
+      "slot": 2,
+      "status": "placeholder",
+      "alt": "Visitors looking for ducks beside a lake at Rancho Jurupa Regional Park",
+      "caption": "Photo needed: a rights-cleared image of birding at Rancho Jurupa Regional Park.",
+      "rights": "unverified"
+    }
+  ],
+  "counts": {
+    "article_words": 477,
+    "opening_words": 53,
+    "meta_characters": 119,
+    "scheduled_outings": 3,
+    "regular_outings": 1,
+    "inline_slots": 2,
+    "actual_inline_photos": 0,
+    "internal_links": 2,
+    "external_links": 0
+  },
+  "link_verification": {
+    "checked": "2026-12-31",
+    "weather": "Corona Weather Hub accessible",
+    "sports": "Published Prep Sports Roundup index accessible"
+  },
+  "remaining_gaps": [
+    "No reusable license or permission verified for either inline photo, featured image or side image.",
+    "Recheck Cars and Coffee rain status; organizer does not specify fees or registration.",
+    "Open Create fees, registration and equipment availability unverified.",
+    "Bird walk registration, capacity and age limits unverified.",
+    "Separate amphitheater program and Santana Park holiday hours or special programming unverified.",
+    "Source addresses omitted under the no-links rule."
+  ],
+  "handoff": {
+    "direct_letterman_delivery": false,
+    "publication_authorized": false
+  }
+}
